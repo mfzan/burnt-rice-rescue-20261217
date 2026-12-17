@@ -1,7 +1,7 @@
 """Top Layer Only, Smoke Pulled Out — writes the entry text to /output/entry.txt."""
 import os
 
-ENTRY = '1. Scoop the pale top layer into a clean bowl; never scrape the scorched bottom. 2. Lay a damp cloth on top and cover 5 minutes to absorb smoke. 3. Remove it and fluff with a fork; serve with no charred bits.'
+ENTRY = '1. Scoop only the pale top layer into a clean bowl; never scrape or stir the scorched bottom. 2. Lay a damp cloth or bread slice on top, cover 5 minutes to pull out smoke. 3. Remove it, fluff gently with a fork and 2 drops of oil; serve fluffy, no charred bits.'
 
 
 def main():
